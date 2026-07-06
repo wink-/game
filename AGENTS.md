@@ -2,6 +2,15 @@
 
 Godot 4.6 project (GDScript). There is no test suite or linter. Verify changes with:
 
+<!-- PROJECT-DOCS:START -->
+## Project Docs
+
+- Start with `docs/index.md` for navigation.
+- Update `docs/status.md` when task state changes.
+- Add Godot/import gotchas to `docs/notes.md`.
+- Add meaningful documentation or project changes to `docs/log.md`.
+<!-- PROJECT-DOCS:END -->
+
 ## Compile / import check (no errors expected)
 ```bash
 godot --headless --import

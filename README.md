@@ -6,6 +6,17 @@ island — forests, a village, winding roads and beaches — talk to an NPC, rea
 signposts, and open a chest. The camera follows the hero in a close,
 Dragon-Warrior/FF-style view.
 
+<!-- PROJECT-DOCS:START -->
+## Project Docs
+
+- [Documentation index](docs/index.md)
+- [Architecture](docs/architecture.md)
+- [Setup](docs/setup.md)
+- [Status](docs/status.md)
+- [Notes](docs/notes.md)
+- [Log](docs/log.md)
+<!-- PROJECT-DOCS:END -->
+
 ## Running the game
 
 1. Open the project in Godot 4.6+ (`project.godot`).
