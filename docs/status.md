@@ -6,11 +6,11 @@ tags: [status, roadmap, godot]
 timestamp: 2026-07-06T00:00:00Z
 ---
 
-# Status
+# Status: Playable Prototype
 
 ## Current Phase
 
-Playable prototype with documentation bootstrap.
+Playable Godot prototype with OKF documentation.
 
 ## Completed
 
@@ -29,3 +29,13 @@ Playable prototype with documentation bootstrap.
 
 - No formal test suite or linter is present.
 - Godot CLI may not be installed on all machines.
+
+## Last Worked On
+
+- 2026-07-07: Refined OKF documentation shape and validation commands.
+
+## Suggested First Command
+
+```bash
+godot --headless --import
+```

@@ -1,3 +1,7 @@
+---
+okf_version: "0.1"
+---
+
 # JRPG Island Docs
 
 Documentation for the Godot 4.6 top-down JRPG island prototype.

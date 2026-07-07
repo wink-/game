@@ -24,10 +24,13 @@ godot --headless --path .
 ## Validate
 
 ```bash
+git diff --check
 godot --headless --import
 ```
 
 Expected benign noise can include runtime texture import warnings, missing `assets/icon.png`, and ALSA warnings. Treat `SCRIPT ERROR` and `Parse Error` as real failures.
+
+There is no configured package manager, test runner, or export/build preset in the current project files.
 
 ## Rebuild Generated Scene
 

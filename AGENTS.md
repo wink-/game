@@ -1,6 +1,14 @@
 # AGENTS.md
 
-Godot 4.6 project (GDScript). There is no test suite or linter. Verify changes with:
+Godot 4.6 project (GDScript). There is no test suite or linter.
+
+## Overview
+
+- `project.godot` defines the main scene, input map, renderer, and `Global` autoload.
+- `scenes/main.tscn` is the generated playable island scene.
+- `scripts/build_island.gd` regenerates the island scene and tileset.
+
+Verify changes with:
 
 <!-- PROJECT-DOCS:START -->
 ## Project Docs
@@ -13,6 +21,7 @@ Godot 4.6 project (GDScript). There is no test suite or linter. Verify changes w
 
 ## Compile / import check (no errors expected)
 ```bash
+git diff --check
 godot --headless --import
 ```
 
